@@ -11,7 +11,7 @@ export default function Announcement() {
             AIBEVA is here
           </p>
           <p className="headline text-ink text-[1.9rem] sm:text-[2.6rem] lg:text-[3rem] [text-wrap:balance] mb-3">
-            AIB. The AI being you can trust and never want to lose.
+            AIBEVA. The AI being you can trust and never want to lose.
           </p>
           <p className="text-soft text-base sm:text-lg max-w-2xl">
             AIBEVA is an intelligent being for Windows that belongs to you, not to a platform. It lives on your PC and remembers you. No ads, no subscription. AIBgin is being built on the same core.
